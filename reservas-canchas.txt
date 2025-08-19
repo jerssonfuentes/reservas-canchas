@@ -1,0 +1,39 @@
+reservas-canchas/
+├── backend/
+│ ├── package.json
+│ ├── .env.example
+│ ├── README.md
+│ └── src/
+│ ├── server.js
+│ ├── config/
+│ │ └── db.js
+│ ├── models/
+│ │ ├── Cancha.js
+│ │ └── Reserva.js
+│ ├── controllers/
+│ │ ├── canchas.controller.js
+│ │ └── reservas.controller.js
+│ ├── routes/
+│ │ ├── index.js
+│ │ ├── canchas.routes.js
+│ │ └── reservas.routes.js
+│ ├── middlewares/
+│ │ 
+  ├── authMiddleware.js
+  ├── errorHandler.js
+  └── validateRequest.js
+│ └── validators/
+│ ├── cancha.js
+│ └── reserva.js
+└── frontend/
+├── package.json
+├── .env.example
+├── README.md
+└── src/
+├── main.jsx
+├── App.jsx
+├── api.js
+└── components/
+├── CanchasList.jsx
+├── Disponibilidad.jsx
+└── ReservaForm.jsx
